@@ -36,6 +36,8 @@ NobateRangi is a smart queue, appointment and fleet-scheduling platform. The sta
 
 Shuttle Student is a transit and shuttle-management platform for student transportation. The stated scope includes route and schedule management, role-based access and responsive web/mobile interfaces.
 
+- Official website: https://plotoaiagent.ir
+
 ### Other selected work
 
 - Cherry Café: ordering, table booking, loyalty, native admin and Android kiosk — https://cherryexperience.ir
@@ -48,6 +50,10 @@ Shuttle Student is a transit and shuttle-management platform for student transpo
 ## Engineering focus
 
 Product architecture, modular full-stack systems, responsive UI, PWA and native packaging, authentication and RBAC, API security, PostgreSQL/MongoDB data layers, Docker/Nginx/Linux operations, CI/CD, backups, rollback, technical SEO, structured data and GEO readiness.
+
+## SEO and GEO as a professional capability
+
+SEO and GEO are part of Amir Haddadi's professional stack, not only repository metadata. The work includes technical and on-page SEO, semantic structure, metadata, canonical and hreflang strategy, Open Graph/Twitter cards, JSON-LD structured data, sitemap/robots, performance, bilingual discoverability and machine-readable `llms.txt` content for AI-search systems.
 
 ## Repository note
 

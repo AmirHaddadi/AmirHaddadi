@@ -15,7 +15,7 @@
 - PWA, native desktop and Android product delivery
 - Node.js, React, Next.js, TypeScript, PostgreSQL, MongoDB, Electron
 - Linux, Docker, Nginx, CI/CD, release automation and production operations
-- Technical SEO, structured data, performance and GEO / AI-search readiness
+- Technical/on-page SEO, structured data, Open Graph, canonical/hreflang, sitemap/robots, performance and GEO / AI-search readiness
 
 ## Selected projects
 
@@ -23,7 +23,7 @@
 - AssetLoredu — IT asset and hardware identity registry for Lorestan education: https://assets.loredu.ir
 - YolBank (AdBank) — online lending and financial-services platform: https://yolbank.com
 - NobateRangi — smart queue and fleet-scheduling platform: https://nobaterangi.ir
-- Shuttle Student — student shuttle and transit management platform
+- Shuttle Student — student shuttle and transit management platform: https://plotoaiagent.ir
 - SetadYar — sales and procurement assistant: https://app.setadyar.com
 - Araka — construction marketplace: https://app.arakaco.com
 

@@ -1,0 +1,139 @@
+================================================================================
+فایل آماده کپی‌پیست برای به‌روزرسانی دستی رزومه جاب‌ویژن (JobVision)
+شناسه کاربری: JV-48401964 | نام: امیررضا حدادی (Amirreza Haddadi)
+================================================================================
+
+راهنمای استفاده:
+- برای هر پروژه، عنوان شغلی، نام پروژه و شرح همان بخش را جداگانه وارد کنید.
+- متن‌ها بر اساس package.json، مستندات معماری و کدهای موجود در workspace پروژه‌ها تنظیم شده‌اند.
+- درباره AssetLoredu در workspace فعلی سورس قابل شناسایی پیدا نشد؛ بنابراین stack دقیق برای آن ادعا نشده است.
+
+--------------------------------------------------------------------------------
+بخش ۱: لینک‌های «نمونه‌کار» (Samples / Portfolio Links)
+--------------------------------------------------------------------------------
+1. https://chartorax.ir
+2. https://assets.loredu.ir
+3. https://yolbank.com
+4. https://nobaterangi.ir
+5. https://plotoaiagent.ir
+6. https://app.setadyar.com
+7. https://app.arakaco.com
+8. https://onlinepayamak.com
+
+--------------------------------------------------------------------------------
+بخش ۲: به‌روزرسانی سابقه ChartoraX
+--------------------------------------------------------------------------------
+
+[فارسی]
+عنوان شغلی: توسعه‌دهنده فول‌استک و معمار پلتفرم ChartoraX
+نام شرکت / پروژه: چارتورایکس (ChartoraX) — chartorax.ir
+مدت همکاری: شهریور ۱۴۰۵ تا کنون
+کشور / شهر: ایران، تهران
+شرح شغلی:
+معماری و توسعه یک پلتفرم تحلیل معاملات و مدیریت ریسک در قالب monorepo مبتنی بر pnpm، شامل داشبورد Next.js/React، پوسته دسکتاپ Electron و سرویس مستقل Cloud. پیاده‌سازی اتصال به MetaTrader 5 از طریق Expert Advisor و Bridge محلی Node.js/TypeScript، ارتباط HTTP/WebSocket، ذخیره‌سازی محلی SQLite، سرویس عمومی Node.js/TypeScript با PostgreSQL، احراز هویت OTP، حساب کاربری و نشست، لایسنس و کلید دسکتاپ، Trial/Subscription، پنل مدیریت /admin، اتصال چارت‌های TradingView، تریلینگ‌استاپ، ژورنال معاملات، هشدارها، رابط دوزبانه فارسی/انگلیسی، audit log و انتشار/به‌روزرسانی امضاشده برای بسته‌های Windows و Linux.
+
+[English]
+Job Title: Full-Stack Developer & Platform Architect — ChartoraX
+Company / Project: ChartoraX — https://chartorax.ir
+Duration: August 2026 – Present
+Location: Tehran, Iran
+Description:
+Architected and developed a trading analytics and risk-control platform as a pnpm monorepo with a Next.js/React dashboard, Electron desktop shell and independent cloud service. Built the Node.js/TypeScript local bridge connecting the MetaTrader 5 Expert Advisor through TCP, HTTP and WebSocket, local SQLite persistence, and a Node.js/TypeScript PostgreSQL-backed public service. Delivered OTP authentication, sessions, desktop keys and licensing, trials/subscriptions, the /admin panel, TradingView charts, trailing-stop risk controls, trading journal, alerts, bilingual FA/EN UI, audit logging, signed releases and self-hosted updates for Windows and Linux packages.
+
+--------------------------------------------------------------------------------
+بخش ۳: پروژه‌های جدید برای «سوابق شغلی / پروژه‌ها»
+--------------------------------------------------------------------------------
+
+=== پروژه ۱: AssetLoredu ===
+
+[فارسی]
+عنوان شغلی: توسعه‌دهنده فول‌استک سامانه شناسنامه تجهیزات (AssetLoredu)
+نام سازمان / پروژه: اداره کل آموزش و پرورش استان لرستان — assets.loredu.ir
+کشور / شهر: ایران، لرستان
+شرح:
+طراحی و توسعه سامانه شناسنامه رایانه و مدیریت دارایی‌های سخت‌افزاری برای مدارس، نواحی و ادارات تابعه اداره کل آموزش و پرورش استان لرستان. قابلیت‌های اصلی شامل ثبت شناسنامه فنی تجهیزات، پیگیری وضعیت و چرخه عمر دارایی، گزارش‌گیری ساختاری و دسترسی چندسطحی برای مدیران و واحدهای سازمانی است. دامنه طبق نیاز پروژه از داخل ایران قابل دسترسی است. (Stack دقیق پس از در دسترس بودن سورس پروژه تکمیل شود.)
+
+[English]
+Job Title: Full-Stack Developer — IT Asset & Hardware Registry System (AssetLoredu)
+Company / Project: Lorestan Province Department of Education — https://assets.loredu.ir
+Location: Lorestan, Iran
+Description:
+Designed and developed a computer identity and hardware-asset registry for schools, districts and administrative offices under the Lorestan Province Department of Education. The platform covers technical equipment records, asset lifecycle tracking, structured reporting and multi-level access for organizational managers and units. The service is intended to be accessed from Iran. (The exact technology stack should be added after the project source is available.)
+
+=== پروژه ۲: YolBank / AdBank ===
+
+[فارسی]
+عنوان شغلی: توسعه‌دهنده فول‌استک پلتفرم آگهی، خدمات مالی و اعتبارسنجی (YolBank / AdBank)
+نام شرکت / پروژه: یول‌بنک (YolBank) — yolbank.com
+شرح:
+توسعه فول‌استک یک پلتفرم آگهی و خدمات مالی با بک‌اند Node.js، Express و TypeScript، دیتابیس PostgreSQL و Prisma ORM، کلاینت کاربر Next.js با خروجی استاتیک و پنل مدیریت اختصاصی HTML/CSS/JavaScript بدون CDN. پیاده‌سازی احراز هویت جداگانه کاربر و مدیر با JWT، ورود OTP و تاریخچه ورود، مدیریت آگهی و تصاویر/فایل‌ها، دسته‌بندی و مناطق، علاقه‌مندی، پیشنهاد و مذاکره، چت بلادرنگ، اعلان‌ها، استعلام اعتبار FVI، تراکنش‌ها و پرداخت با حالت تست و درگاه ZarinPal. معماری بک‌اند به‌صورت ماژولار و لایه‌بندی‌شده routes → controllers → services → validators با migration و seedهای Prisma طراحی شده است.
+
+[English]
+Job Title: Full-Stack Developer — Marketplace, Lending & FinTech Platform (YolBank / AdBank)
+Company / Project: YolBank — https://yolbank.com
+Description:
+Developed a full-stack marketplace and financial-services platform with a Node.js, Express and TypeScript backend, PostgreSQL with Prisma ORM, a static-output Next.js user client, and a dedicated framework-free HTML/CSS/JavaScript admin console. Implemented separate JWT authentication for users and administrators, OTP login and login history, ads with image/file management, categories and regions, saved listings, offers and negotiation, real-time chat, notifications, FVI credit inquiries, transactions and payment flows with mock and ZarinPal modes. The backend follows a modular routes → controllers → services → validators architecture with Prisma migrations and seed workflows.
+
+=== پروژه ۳: NobateRangi ===
+
+[فارسی]
+عنوان شغلی: توسعه‌دهنده فول‌استک سامانه نوبت‌دهی و مدیریت ناوگان
+نام شرکت / پروژه: نوبت رنگی (NobateRangi) — nobaterangi.ir
+شرح:
+توسعه monorepo مبتنی بر npm workspaces شامل API با Express 5، TypeScript، Prisma 6 و PostgreSQL، وب‌اپلیکیشن Next.js 15/React 19 و دو پوسته اندرویدی Capacitor 6 برای راننده و مدیر. طراحی مدل نقش‌های DRIVER، OWNER و ADMIN، ثبت خودرو و نگاشت یک تا دو راننده برای هر خودرو، احراز هویت OTPVY، موتور نوبت‌دهی عادلانه بر اساس زمان بارگیری قبلی، پنجره ۲۴ ساعته، وضعیت‌های صف و ثبت رویدادهای audit. پیاده‌سازی داشبورد راننده، خلاصه عمومی صف، پایش زنده صف در پنل ادمین، مدیریت خودرو و راننده، تأیید مدارک، اطلاعیه‌ها، FAQ و قوانین، migration خودکار و CI/CD برای استقرار روی Runflare.
+
+[English]
+Job Title: Full-Stack Developer — Smart Queue & Fleet Scheduling Platform (NobateRangi)
+Company / Project: NobateRangi — https://nobaterangi.ir
+Description:
+Built an npm-workspaces monorepo with an Express 5/TypeScript API, Prisma 6 and PostgreSQL, a Next.js 15/React 19 web application, and two Capacitor 6 Android shells for drivers and administrators. Designed DRIVER, OWNER and ADMIN roles, vehicle registration with one-to-two driver assignments, OTPVY authentication, a fair queue engine ordered by previous loading time with a 24-hour window, queue states and audited events. Delivered driver dashboards, a public queue summary, live admin queue monitoring, vehicle and driver management, document verification, announcements, FAQs, rules, automated migrations and Runflare CI/CD deployment.
+
+=== پروژه ۴: Shuttle Student ===
+
+[فارسی]
+عنوان شغلی: توسعه‌دهنده فول‌استک و معمار سامانه حمل‌ونقل دانشجویی
+نام شرکت / پروژه: Shuttle Student — plotoaiagent.ir
+سازمان / حوزه: سامانه مدیریت و رزرو سرویس ایاب‌وذهاب دانشجویان دانشگاه ملی مهارت استان لرستان
+شرح:
+معماری و توسعه monorepo مبتنی بر pnpm شامل API با Node.js/Express و TypeScript، PostgreSQL با Drizzle ORM، Zod، JWT و Helmet، وب‌اپلیکیشن Next.js 15/React 19 به‌صورت PWA، اپ‌های اندرویدی Capacitor 6 برای دانشجو و راننده، و اپ دسکتاپ Electron برای مدیریت ادمین در Windows و Linux. پیاده‌سازی نقش‌ها و مجوزهای مشترک برای دانشجو، راننده و مدیر، مدیریت مسیر و برنامه حرکت، رزرو و نقشه صندلی، کیف پول و ledger تراکنش‌ها، شارژ و پرداخت با درگاه، ثبت و تأیید راننده و مدارک، اسکن/اعتبارسنجی بلیت، پشتیبانی و رهگیری سفر، نشست هفت‌روزه، audit log، قفل تراکنشی PostgreSQL برای جلوگیری از رزرو هم‌زمان صندلی و SEO/GEO شامل metadata، Open Graph، JSON-LD، sitemap و llms.txt.
+
+[English]
+Job Title: Full-Stack Developer & Platform Architect — Shuttle Student
+Company / Project: Shuttle Student — https://plotoaiagent.ir
+Organization / Domain: Student transportation and reservation system for the National Skills University of Lorestan
+Description:
+Architected and developed a pnpm monorepo with a Node.js/Express TypeScript API, PostgreSQL with Drizzle ORM, Zod validation, JWT and Helmet, a Next.js 15/React 19 PWA, Capacitor 6 Android apps for students and drivers, and an Electron desktop administrator app for Windows and Linux. Implemented shared student/driver/admin permissions, route and schedule management, trip booking and seat maps, wallet and transaction ledger, top-ups and payment gateways, driver registration and document verification, ticket scanning/validation, support and trip tracking, seven-day sessions, audit logging, PostgreSQL transaction locks for concurrent seat booking, and SEO/GEO assets including metadata, Open Graph, JSON-LD, sitemap and llms.txt.
+
+--------------------------------------------------------------------------------
+بخش ۴: مهارت‌های جدید برای «نرم‌افزارها» و «مهارت‌های تکمیلی»
+--------------------------------------------------------------------------------
+
+نرم‌افزارها / Software:
+- Node.js + Express + TypeScript | پیشرفته / Advanced
+- Next.js + React + PWA | پیشرفته / Advanced
+- PostgreSQL + Prisma + Drizzle ORM | پیشرفته / Advanced
+- Electron + Capacitor Android Packaging | پیشرفته / Advanced
+- JWT + OTPVY/sms.ir Authentication + RBAC | پیشرفته / Advanced
+- WebSocket / Real-time Systems | پیشرفته / Advanced
+- Docker + Nginx + Linux + Runflare Deployment | پیشرفته / Advanced
+- Technical SEO, Open Graph, JSON-LD, Sitemap & GEO | پیشرفته / Advanced
+- Playwright / E2E & Visual Testing | پیشرفته / Advanced (در صورت ثبت در بخش مهارت‌ها)
+
+مهارت‌های تکمیلی / Additional Skills:
+- Full-Stack Web Platform Architecture
+- PWA, Android WebView/Capacitor & Native Desktop Packaging
+- Modular Layered Architecture and API Design
+- PostgreSQL Transactions, Locking, Migrations and Audit Logs
+- CI/CD, Self-Hosted Releases, Monitoring, Backup and Rollback
+- Technical SEO, Structured Data and Generative Engine Optimization (GEO)
+
+--------------------------------------------------------------------------------
+بخش ۵: متن پیشنهادی «درباره من»
+--------------------------------------------------------------------------------
+
+[فارسی]
+توسعه‌دهنده فول‌استک وب، PWA و اپلیکیشن دسکتاپ و مهندس DevOps با تجربه در معماری و توسعه سامانه‌های سازمانی، مالی، تریدینگ، نوبت‌دهی و حمل‌ونقل. مسلط به Node.js، TypeScript، React، Next.js، PostgreSQL، طراحی API، احراز هویت، RBAC، تراکنش‌های پایگاه داده و استقرار CI/CD. چرخه کامل محصول را از تحلیل نیاز و طراحی UI/UX تا توسعه بک‌اند، اپلیکیشن موبایل و دسکتاپ، SEO/GEO، امنیت، مانیتورینگ و نگهداری پروداکشن پوشش می‌دهم.
+
+[English]
+Full-Stack Web, PWA and Desktop Application Developer & DevOps Engineer experienced in architecting enterprise, FinTech, trading, queue-management and transportation systems. Skilled in Node.js, TypeScript, React, Next.js, PostgreSQL, API design, authentication, RBAC, database transactions and CI/CD delivery. I cover the complete product lifecycle—from requirements and modern UI/UX to backend services, mobile and desktop clients, SEO/GEO, security, monitoring and long-term production maintenance.
+================================================================================

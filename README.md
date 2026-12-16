@@ -64,7 +64,7 @@ I build infrastructure and product together: from the Linux server and release p
 | **AssetLoredu** | Hardware identity and IT-asset registry for schools, districts and offices of Lorestan Department of Education | Full-stack web platform | [assets.loredu.ir](https://assets.loredu.ir) |
 | **YolBank (AdBank)** | Online lending and financial-services platform with user/admin dashboards and loan workflows | Full-stack web platform | [yolbank.com](https://yolbank.com) |
 | **NobateRangi** | Smart queue and fleet-scheduling platform with PWA, mobile app, OTP and operator/admin panels | `PWA` `Mobile` `Admin` | [nobaterangi.ir](https://nobaterangi.ir) |
-| **Shuttle Student** | Student shuttle and transit management platform with routes, schedules and role-based access | Full-stack web/mobile platform | — |
+| **Shuttle Student** | Student shuttle and transit management platform with routes, schedules, reservations, seat maps, wallets and role-based access | `Next.js` `Express` `PostgreSQL` `Electron` `Capacitor` | [plotoaiagent.ir](https://plotoaiagent.ir) |
 
 > Project descriptions are intentionally limited to verified portfolio scope. Detailed implementation notes are maintained in [`llms-full.txt`](./llms-full.txt) for machine-readable discovery.
 
@@ -86,7 +86,7 @@ I build infrastructure and product together: from the Linux server and release p
 
 ## `05.1` &nbsp;SEO & GEO
 
-This profile is published as a GitHub README, so page-level HTML metadata, canonical tags and a sitemap belong to the linked product websites rather than this repository. For profile and AI-search discoverability, the repository provides:
+SEO and GEO are part of my professional stack: I implement technical/on-page SEO, structured data, Open Graph, canonical/hreflang strategy, sitemap/robots, performance improvements and Generative Engine Optimization for product websites. This profile is published as a GitHub README, so page-level HTML metadata belongs to the linked product websites. For profile and AI-search discoverability, this repository also provides:
 
 - [`llms.txt`](./llms.txt) — concise, citation-friendly identity and project facts
 - [`llms-full.txt`](./llms-full.txt) — expanded project and capability reference
