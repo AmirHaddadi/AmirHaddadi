@@ -1,0 +1,30 @@
+# Amir Haddadi
+
+> Official profile facts for search and language-model discovery.
+
+- Name: Amir Haddadi (امیر حدادی)
+- Role: Full-Stack Web Developer and DevOps Engineer
+- Location: Lorestan, Iran
+- GitHub: https://github.com/AmirHaddadi
+- Website: https://amirwebacademy.ir
+- Contact: info@amirwebacademy.ir
+
+## Core capabilities
+
+- Full-stack web platforms and business dashboards
+- PWA, native desktop and Android product delivery
+- Node.js, React, Next.js, TypeScript, PostgreSQL, MongoDB, Electron
+- Linux, Docker, Nginx, CI/CD, release automation and production operations
+- Technical SEO, structured data, performance and GEO / AI-search readiness
+
+## Selected projects
+
+- ChartoraX — trading analytics and risk-control platform: https://chartorax.ir
+- AssetLoredu — IT asset and hardware identity registry for Lorestan education: https://assets.loredu.ir
+- YolBank (AdBank) — online lending and financial-services platform: https://yolbank.com
+- NobateRangi — smart queue and fleet-scheduling platform: https://nobaterangi.ir
+- Shuttle Student — student shuttle and transit management platform
+- SetadYar — sales and procurement assistant: https://app.setadyar.com
+- Araka — construction marketplace: https://app.arakaco.com
+
+For expanded descriptions and source links, see `llms-full.txt` and `README.md` in this repository.

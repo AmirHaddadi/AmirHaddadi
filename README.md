@@ -60,6 +60,13 @@ I build infrastructure and product together: from the Linux server and release p
 | **SetadYar** | Sales & procurement assistant — contacts, official price proposals, reminders, stamped documents and tender tracking; offline-ready PWA | `Node.js` `Express` `MongoDB` | [app.setadyar.com](https://app.setadyar.com) |
 | **Araka** | Construction marketplace — projects and contractor bids, materials market, machinery rental, live support chat, OTP login, push | `Express` `MongoDB` `Capacitor` `FCM` | [app.arakaco.com](https://app.arakaco.com) |
 | **Online Payamak** | SMS service website — pixel-perfect Figma build, RTL, light & dark themes | `HTML` `CSS` `jQuery` | [onlinepayamak.com](https://onlinepayamak.com) |
+| **ChartoraX** | Trading analytics and risk-control platform — TradingView charts, trailing stop, journal, alerts, bilingual UI and admin dashboard | `React` `Node.js` `PostgreSQL` `Electron` | [chartorax.ir](https://chartorax.ir) |
+| **AssetLoredu** | Hardware identity and IT-asset registry for schools, districts and offices of Lorestan Department of Education | Full-stack web platform | [assets.loredu.ir](https://assets.loredu.ir) |
+| **YolBank (AdBank)** | Online lending and financial-services platform with user/admin dashboards and loan workflows | Full-stack web platform | [yolbank.com](https://yolbank.com) |
+| **NobateRangi** | Smart queue and fleet-scheduling platform with PWA, mobile app, OTP and operator/admin panels | `PWA` `Mobile` `Admin` | [nobaterangi.ir](https://nobaterangi.ir) |
+| **Shuttle Student** | Student shuttle and transit management platform with routes, schedules and role-based access | Full-stack web/mobile platform | — |
+
+> Project descriptions are intentionally limited to verified portfolio scope. Detailed implementation notes are maintained in [`llms-full.txt`](./llms-full.txt) for machine-readable discovery.
 
 ## `04` &nbsp;What I build
 
@@ -76,6 +83,16 @@ I build infrastructure and product together: from the Linux server and release p
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,ts,js,nextjs,react,electron,mongodb,postgres,prisma,sqlite,docker,nginx,linux,githubactions,cloudflare,python&perline=9&theme=dark" alt="Node.js, NestJS, Express, TypeScript, JavaScript, Next.js, React, Electron, MongoDB, PostgreSQL, Prisma, SQLite, Docker, Nginx, Linux, GitHub Actions, Cloudflare, Python">
 </p>
+
+## `05.1` &nbsp;SEO & GEO
+
+This profile is published as a GitHub README, so page-level HTML metadata, canonical tags and a sitemap belong to the linked product websites rather than this repository. For profile and AI-search discoverability, the repository provides:
+
+- [`llms.txt`](./llms.txt) — concise, citation-friendly identity and project facts
+- [`llms-full.txt`](./llms-full.txt) — expanded project and capability reference
+- Clear project names, official URLs, semantic headings and descriptive image `alt` text
+
+The profile's public identity is **Amir Haddadi**, Full-Stack Web Developer and DevOps Engineer, based in Lorestan, Iran. See the linked sites for each product's canonical SEO implementation.
 
 ## `06` &nbsp;How I ship
 
