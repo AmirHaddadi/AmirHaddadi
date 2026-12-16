@@ -16,9 +16,10 @@
 3. https://yolbank.com
 4. https://nobaterangi.ir
 5. https://plotoaiagent.ir
-6. https://app.setadyar.com
-7. https://app.arakaco.com
-8. https://onlinepayamak.com
+6. https://setadyar.com
+7. https://app.setadyar.com
+8. https://app.arakaco.com
+9. https://onlinepayamak.com
 
 --------------------------------------------------------------------------------
 بخش ۲: به‌روزرسانی سابقه ChartoraX
@@ -103,6 +104,48 @@ Company / Project: Shuttle Student — https://plotoaiagent.ir
 Organization / Domain: Student transportation and reservation system for the National Skills University of Lorestan
 Description:
 Architected and developed a pnpm monorepo with a Node.js/Express TypeScript API, PostgreSQL with Drizzle ORM, Zod validation, JWT and Helmet, a Next.js 15/React 19 PWA, Capacitor 6 Android apps for students and drivers, and an Electron desktop administrator app for Windows and Linux. Implemented shared student/driver/admin permissions, route and schedule management, trip booking and seat maps, wallet and transaction ledger, top-ups and payment gateways, driver registration and document verification, ticket scanning/validation, support and trip tracking, seven-day sessions, audit logging, PostgreSQL transaction locks for concurrent seat booking, and SEO/GEO assets including metadata, Open Graph, JSON-LD, sitemap and llms.txt.
+
+=== پروژه ۵: آراکا (Araka) ===
+
+[فارسی]
+عنوان شغلی: توسعه‌دهنده فول‌استک پلتفرم خدمات ساخت‌وساز (Araka)
+نام شرکت / پروژه: آراکا (Araka) — app.arakaco.com
+شرح:
+توسعه پلتفرم یکپارچه خدمات ساخت‌وساز برای اتصال کارفرما، پیمانکار، تأمین‌کننده مصالح و مالک ماشین‌آلات. پیاده‌سازی بک‌اند Node.js/Express با MongoDB/Mongoose، فرانت‌اند Vanilla JavaScript و HTML/CSS، نسخه PWA با Service Worker و اپ اندرویدی Capacitor. قابلیت‌ها شامل ثبت پروژه و دریافت پیشنهاد پیمانکار، قرارداد و پیگیری اجرا، بازار خریدوفروش مصالح، اجاره ماشین‌آلات، پنل مدیریت کاربران/پروژه‌ها/سفارش‌ها/مجوزها، پشتیبانی و چت زنده، اعلان‌های درون‌برنامه‌ای، پیامک و Push با Firebase Cloud Messaging، احراز هویت OTP، پشتیبانی RTL فارسی و کنترل‌های امنیتی/Rate Limit است.
+
+[English]
+Job Title: Full-Stack Developer — Construction Services Platform (Araka)
+Company / Project: Araka — https://app.arakaco.com
+Description:
+Developed an integrated construction-services platform connecting clients, contractors, material suppliers and heavy-equipment owners. Built the Node.js/Express backend with MongoDB/Mongoose, a framework-free JavaScript/HTML/CSS frontend, a PWA with Service Worker and an Android Capacitor app. Delivered project registration and contractor bidding, contract and execution tracking, construction-material marketplace, equipment rental, admin management for users/projects/orders/market permissions, support and live chat, in-app/SMS/push notifications with Firebase Cloud Messaging, OTP authentication, Persian RTL support and security/rate-limit controls.
+
+=== پروژه ۶: ستادیار (SetadYar) ===
+
+[فارسی]
+عنوان شغلی: توسعه‌دهنده فول‌استک و مسئول فنی سامانه ستادیار
+نام شرکت / پروژه: ستادیار (SetadYar) — setadyar.com / app.setadyar.com
+شرح:
+توسعه اپلیکیشن PWA فارسی و RTL برای تیم‌های فروش و تأمین‌کنندگان دولتی با بک‌اند Node.js/Express، نشست امن با express-session و connect-mongo، دیتابیس MongoDB/Mongoose و پنل مدیریت دسکتاپ Electron برای Linux و Windows. پیاده‌سازی مدیریت مخاطبین و تایم‌لاین یادداشت‌ها، کالا و خدمات و دسته‌بندی‌ها، صدور پیشنهاد مالی رسمی با پیش‌نمایش چاپ و خروجی PDF، درج مهر و امضا روی اسناد، ورود و خروج Excel، رصد مناقصه‌ها و خریدهای سامانه ستاد، تطبیق و گزارش زمان‌بندی‌شده، تحلیل بازار، یادآوری شمسی، اشتراک و کد تخفیف، پرداخت زرین‌پال، تیکت پشتیبانی، API عمومی و SSO/OAuth، بک‌آپ، لاگ مرکزی و استقرار/نگهداری پروداکشن.
+
+[English]
+Job Title: Full-Stack Developer & Technical Lead — SetadYar
+Company / Project: SetadYar — https://setadyar.com (app: https://app.setadyar.com)
+Description:
+Developed a Persian RTL PWA for sales teams and government procurement suppliers with a Node.js/Express backend, secure express-session/connect-mongo sessions, MongoDB/Mongoose and an Electron administration console for Linux and Windows. Implemented contact management and note timelines, product/service catalogs, formal quotation generation with print previews and PDF output, stamps and signatures on documents, Excel import/export, automated tenders and procurement monitoring, search profiles and matching, scheduled email/file reports, market analytics, Persian-calendar reminders, subscriptions and discounts, ZarinPal payments, support tickets, public APIs and SSO/OAuth, backups, centralized logs and production operations.
+
+=== پروژه ۷: آنلاین پیامک (Online Payamak) ===
+
+[فارسی]
+عنوان شغلی: توسعه‌دهنده فرانت‌اند وب‌سایت آنلاین پیامک
+نام شرکت / پروژه: آنلاین پیامک (Online Payamak) — onlinepayamak.com
+شرح:
+پیاده‌سازی فرانت‌اند وب‌سایت سامانه ارسال پیامک بر اساس طراحی Figma با تمرکز بر وفاداری دقیق به طرح، ساختار RTL فارسی، واکنش‌گرایی و تم روشن/تیره. توسعه با HTML5 و CSS3 بدون فریم‌ورک و بدون مرحله build، jQuery 3.7.1 به‌صورت local، فونت‌ها و آیکن‌های local، کامپوننت‌های reusable برای header/footer/mobile drawer و صفحات محصول، ورود و ثبت‌نام، پنل پیامک، تعرفه، ارسال انبوه، وب‌سرویس، اتوماسیون، افزونه‌ها، مقالات، FAQ، تماس و قوانین. پیاده‌سازی تعاملات UI مانند OTP، مودال، آکاردئون، تب، کروسل، اعتبارسنجی فرم، اسکرول‌ریویل، منوی موبایل و مدیریت تم.
+
+[English]
+Job Title: Front-End Developer — Online Payamak SMS Platform Website
+Company / Project: Online Payamak — https://onlinepayamak.com
+Description:
+Implemented the frontend of an SMS-service website from Figma with pixel-accurate visual fidelity, Persian RTL layout, responsive behavior and complete light/dark theme support. Built with framework-free HTML5/CSS3 and locally hosted jQuery 3.7.1, fonts, icons and assets. Created reusable header, footer and mobile-drawer components and a multi-page information architecture covering authentication, SMS panel, pricing, bulk SMS, web service, automation, plugins, articles, FAQ, contact and legal pages. Implemented OTP UI, modals, accordions, tabs, carousels, form validation, scroll reveal, mobile navigation and theme switching.
 
 --------------------------------------------------------------------------------
 بخش ۴: مهارت‌های جدید برای «نرم‌افزارها» و «مهارت‌های تکمیلی»

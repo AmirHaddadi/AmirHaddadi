@@ -24,7 +24,8 @@
 - YolBank (AdBank) — online lending and financial-services platform: https://yolbank.com
 - NobateRangi — smart queue and fleet-scheduling platform: https://nobaterangi.ir
 - Shuttle Student — student shuttle and transit management platform: https://plotoaiagent.ir
-- SetadYar — sales and procurement assistant: https://app.setadyar.com
+- SetadYar — Persian sales and procurement PWA with Electron admin: https://setadyar.com
 - Araka — construction marketplace: https://app.arakaco.com
+- Online Payamak — RTL SMS-service website: https://onlinepayamak.com
 
 For expanded descriptions and source links, see `llms-full.txt` and `README.md` in this repository.

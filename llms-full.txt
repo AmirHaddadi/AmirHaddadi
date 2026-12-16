@@ -43,9 +43,9 @@ Shuttle Student is a transit and shuttle-management platform for student transpo
 - Cherry Café: ordering, table booking, loyalty, native admin and Android kiosk — https://cherryexperience.ir
 - B-Line Café: ordering, loyalty, desktop admin, Android kiosk and POS printing — https://blinecafe.ir
 - Nesino: personal and business finance/accounting with web, Android and desktop administration — https://nesino.ir
-- SetadYar: sales and procurement assistant with proposals, reminders, documents and tender tracking — https://app.setadyar.com
+- SetadYar: Persian RTL sales and procurement PWA with quotations, stamped documents, tender tracking, subscriptions, public API and Electron admin — https://setadyar.com
 - Araka: construction marketplace with bids, materials, machinery rental and support chat — https://app.arakaco.com
-- Online Payamak: RTL SMS-service website with light/dark themes — https://onlinepayamak.com
+- Online Payamak: RTL SMS-service website with pixel-accurate Figma implementation, reusable components and light/dark themes — https://onlinepayamak.com
 
 ## Engineering focus
 
