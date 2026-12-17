@@ -23,7 +23,7 @@
 
 ## `01` &nbsp;About
 
-**Hi, I'm Amir Haddadi** (امیر حدادی) — founder of **[AmirWeb Academy](https://amirwebacademy.ir)** (امیر وب آکادمی), a web academy and development team in Iran.
+**Hi, I'm Amir Haddadi** (امیر حدادی) — **Full-Stack Web Developer & DevOps Engineer**, and founder of **[AmirWeb Academy](https://amirwebacademy.ir)** (امیر وب آکادمی), a web academy and development team in Iran.
 I build infrastructure and product together: from the Linux server and release pipeline to the desktop app the team works in every day.
 
 - **DevOps** — Linux, Docker, Nginx, CI/CD, zero-downtime deploys, backups & monitoring
@@ -63,7 +63,7 @@ I build infrastructure and product together: from the Linux server and release p
 | **ChartoraX** | Trading analytics and risk-control platform — TradingView charts, trailing stop, journal, alerts, bilingual UI and admin dashboard | `React` `Node.js` `PostgreSQL` `Electron` | [chartorax.ir](https://chartorax.ir) |
 | **AssetLoredu** | Hardware identity and IT-asset registry for schools, districts and offices of Lorestan Department of Education | Full-stack web platform | [assets.loredu.ir](https://assets.loredu.ir) |
 | **YolBank (AdBank)** | Online lending and financial-services platform with user/admin dashboards and loan workflows | Full-stack web platform | [yolbank.com](https://yolbank.com) |
-| **NobateRangi** | Smart queue and fleet-scheduling platform with PWA, mobile app, OTP and operator/admin panels | `PWA` `Mobile` `Admin` | [nobaterangi.ir](https://nobaterangi.ir) |
+| **NobateRangi** | Smart queue and fleet-scheduling platform with PWA, mobile app, OTP and operator/admin panels | `PWA` `Mobile` `Admin` | [nobatrangi.ir](https://nobatrangi.ir) |
 | **Shuttle Student** | Student shuttle and transit management platform with routes, schedules, reservations, seat maps, wallets and role-based access | `Next.js` `Express` `PostgreSQL` `Electron` `Capacitor` | [plotoaiagent.ir](https://plotoaiagent.ir) |
 
 > Project descriptions are intentionally limited to verified portfolio scope. Detailed implementation notes are maintained in [`llms-full.txt`](./llms-full.txt) for machine-readable discovery.

@@ -2,7 +2,7 @@
 
 ## Identity
 
-Amir Haddadi (امیر حدادی) is a Full-Stack Web Developer and DevOps Engineer based in Lorestan, Iran. His public GitHub profile is https://github.com/AmirHaddadi and his studio website is https://amirwebacademy.ir.
+Amir Haddadi (امیر حدادی) is a Full-Stack Web Developer & DevOps Engineer and Founder of AmirWeb Academy, based in Lorestan, Iran. His public GitHub profile is https://github.com/AmirHaddadi and his studio website is https://amirwebacademy.ir.
 
 ## Portfolio
 
@@ -30,7 +30,7 @@ YolBank, also known as AdBank in project references, is an online lending and fi
 
 NobateRangi is a smart queue, appointment and fleet-scheduling platform. The stated scope includes a PWA, mobile app, admin/operator panels, OTP authentication, cooldown and time-window rules, role-based access and live queue-status tracking.
 
-- Official website: https://nobaterangi.ir
+- Official website: https://nobatrangi.ir
 
 ### Shuttle Student
 

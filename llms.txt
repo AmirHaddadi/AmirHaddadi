@@ -3,7 +3,7 @@
 > Official profile facts for search and language-model discovery.
 
 - Name: Amir Haddadi (امیر حدادی)
-- Role: Full-Stack Web Developer and DevOps Engineer
+- Role: Full-Stack Web Developer & DevOps Engineer · Founder of AmirWeb Academy
 - Location: Lorestan, Iran
 - GitHub: https://github.com/AmirHaddadi
 - Website: https://amirwebacademy.ir
@@ -22,7 +22,7 @@
 - ChartoraX — trading analytics and risk-control platform: https://chartorax.ir
 - AssetLoredu — IT asset and hardware identity registry for Lorestan education: https://assets.loredu.ir
 - YolBank (AdBank) — online lending and financial-services platform: https://yolbank.com
-- NobateRangi — smart queue and fleet-scheduling platform: https://nobaterangi.ir
+- NobateRangi — smart queue and fleet-scheduling platform: https://nobatrangi.ir
 - Shuttle Student — student shuttle and transit management platform: https://plotoaiagent.ir
 - SetadYar — Persian sales and procurement PWA with Electron admin: https://setadyar.com
 - Araka — construction marketplace: https://app.arakaco.com
